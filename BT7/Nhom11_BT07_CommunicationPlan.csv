@@ -1,0 +1,13 @@
+﻿Mã,Nội dung,Người gửi hoặc phụ trách,Người nhận,Tần suất hoặc khi nào gửi,Kênh và phương thức,Định dạng,Nơi lưu chính,Khi nào cần báo tiếp và báo cho ai?
+COM-01,Việc trong ngày,Đạt,"Vũ, Duy",9 giờ ngày làm việc,Họp (Interactive),"Việc xong, việc tới, trở ngại",Trello,"Vướng 4 giờ báo Đạt. Sau 1 ngày, nếu ảnh hưởng mốc học phần, Đạt báo GVHD."
+COM-02,Kế hoạch vòng lặp,Đạt,"Vũ, Duy, quản lý",Đầu vòng lặp,Họp (Interactive),Danh sách việc và tiêu chí đạt,Trello,"Sau 1 ngày chưa chốt ưu tiên, Đạt xin ý kiến chủ nhà hàng."
+COM-03,Đơn hàng M và màn hình bếp N,Vũ,"Phục vụ, bếp",Khi đổi luồng,Demo (Interactive),Phiếu thử một đơn,Drive/UAT,"Sai món hoặc sai bàn, dừng thử và báo Đạt ngay."
+COM-04,"Đối soát O, P và Q",Duy,Quản lý nhà hàng,Cuối ca thử,Email (Push),"Bảng đơn, hóa đơn, tổng thu",Drive/UAT,"Lệch bất kỳ số tiền nào, báo Đạt trong 15 phút."
+COM-05,"Tiến độ A–H, chi phí và rủi ro",Đạt,"GVHD, chủ nhà hàng, quản lý",15 giờ 30 cuối tuần làm việc,Email (Push),"RAG, CPI, SPI và EAC",Drive/Tuan,"Khi đỏ, Đạt báo ngay. GVHD xem xét mốc học phần, chủ nhà hàng duyệt chi phí, quản lý chốt ca thử."
+COM-06,Lỗi kiểm tra kết nối D/E,GitHub / Vũ,"Vũ, Đạt",Ngay khi chạy lỗi,Email tự động (Push),"Mã bản, bước lỗi, liên kết",GitHub Actions,"Vũ chưa nhận sau 15 phút, Đạt gọi trực tiếp. Sau 2 giờ chưa có phương án, báo quản lý nhà hàng."
+COM-07,TT01 và DT01 khi tích hợp F,Đạt,"Duy, Vũ",Ngay khi tái hiện,Gọi (Interactive),"Mã đơn, bước thử, ảnh",GitHub Issues,"Duy nhận trong 15 phút. Sau 2 giờ chưa có phương án, Đạt báo quản lý nhà hàng."
+COM-08,Duyệt thay đổi,Đạt,"Chủ nhà hàng, quản lý nhà hàng",Trước khi đổi phạm vi hoặc lịch,Email (Push),Phiếu nêu tác động lịch và chi phí,Drive/CR,"Quá hạn ghi trên phiếu, Đạt nhắc người duyệt và giữ kế hoạch gốc."
+COM-09,Kết quả thử lại,Đạt,"Duy, Vũ, quản lý",Trong 1 giờ sau thử,Email (Push),"Kết quả thử lại O, P, Q",Drive/Test,"Còn lỗi chặn, Đạt báo quản lý nhà hàng ngay và giữ lệnh dừng."
+COM-10,Lịch thử và thiết bị,Đạt,"Quản lý, phục vụ, bếp, hỗ trợ thiết bị khi cần",Khi chốt hoặc đổi ca,"Calendar, email (Push)","Lịch ca, vai trò, máy và mạng",Google Calendar,"Trước ca 2 giờ, thiếu máy thì Đạt liên hệ hỗ trợ thiết bị, thiếu người thì báo quản lý."
+COM-11,Hướng dẫn hiện hành,Duy,"Phục vụ, bếp",Trước mỗi ca và khi đổi bản,"Drive (Pull), tin nhắn (Push)","Một liên kết, số bản và ngày",Drive/UAT,"Trước ca 1 giờ chưa xác nhận, Duy báo quản lý và hướng dẫn lại."
+COM-12,Xác nhận nghiệm thu,Quản lý,"Chủ nhà hàng, Đạt",Sau mỗi đợt UAT,Họp (Interactive),"Biên bản, tỷ lệ đạt và lỗi chặn",Drive/UAT,"Sau 1 ngày còn bất đồng, Đạt trình chủ nhà hàng quyết định phạm vi."
